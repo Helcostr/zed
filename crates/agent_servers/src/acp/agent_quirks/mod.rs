@@ -1,7 +1,7 @@
 pub mod cursor;
 pub mod grok;
 
-use agent_client_protocol::schema as acp;
+use agent_client_protocol::schema::v1 as acp;
 use project::AgentId;
 use serde::Deserialize;
 

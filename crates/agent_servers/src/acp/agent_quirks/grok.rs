@@ -1,4 +1,4 @@
-use agent_client_protocol::schema as acp;
+use agent_client_protocol::schema::v1 as acp;
 use project::AgentId;
 
 pub(crate) const GROK_ID: &str = "grok";
